@@ -2,7 +2,7 @@
 
 - [Installing](Installing)
 - [Safety and logging](Madhouse-Mods-Safety-and-Logging-Notice)
-- [Changelog](Changelog)
+- [Changelog](https://github.com/madmikepro/Madhouse-Modpack/blob/main/CHANGELOG.md)
 
 **Mods**
 
