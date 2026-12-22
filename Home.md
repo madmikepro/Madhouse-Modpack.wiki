@@ -2,7 +2,7 @@
 
 Flyout mods by MadMikePro. Get the pack from the [Releases](https://github.com/madmikepro/Madhouse-Modpack/releases) page of this repository, and nowhere else.
 
-These pages describe **Release 1.3**. If your version is newer, some buttons may have moved.
+These pages describe **Release 1.4**. If your version is newer, some buttons may have moved. What changed in each release is in the [Changelog](https://github.com/madmikepro/Madhouse-Modpack/blob/main/CHANGELOG.md).
 
 ## Start here
 
@@ -13,10 +13,10 @@ These pages describe **Release 1.3**. If your version is newer, some buttons may
 
 | Mod | File | What it's for |
 |---|---|---|
-| [Madhouse Multiplayer](Madhouse-Multiplayer) | MadhouseMultiplayer.dll | Steam lobbies, flying and fighting together, chat, Jimmy Rig |
+| [Madhouse Multiplayer](Madhouse-Multiplayer) | MadhouseMultiplayer.dll | Steam lobbies, flying and fighting together, chat, Jimfantry |
 | [Loyal Wingman](Loyal-Wingman) | LoyalWingman.dll | Spawn your saved craft as drones that fly with you or against you |
 | [Diagnostic Suite](Diagnostic-Suite) | MadhouseDiagnosticSuite.dll | RCS, aero and engine tools in the editor |
-| [Craft Organizer](Craft-Organizer) | FlyoutCraftFolders.dll | Folders, sorting, pictures and craft cards in the load and save windows |
+| [Craft Organizer](Craft-Organizer) | FlyoutCraftFolders.dll | Folders, sorting, pictures and cards for your crafts and subassemblies |
 | [Flyout Refuel & Rearm](Refuel-and-Rearm) | FlyoutRefuelRearm.dll | Refuel and rearm in the air, swap missiles from a weapons map |
 | [Exhaust FX](Exhaust-FX) | FlyoutExhaustFX.dll | An effect part for afterburners, smoke, contrails and more |
 | [HUDCycle](HUDCycle) | FlyoutHudCycle.dll | Move and resize the flight HUD, GIFs on the loading screen |
@@ -34,5 +34,5 @@ Every mod's settings are inside the game, under the gear. You don't have to edit
 ## Help and reporting problems
 
 - Security problems: the [Security](https://github.com/madmikepro/Madhouse-Modpack/security) tab (a private report).
-- Anything else: open an issue here or message me on Discord. A copy of `Flyout\MelonLoader\Latest.log` from the run where it happened helps a lot.
+- Anything else: open an issue here or message me on Discord. A copy of `Flyout\MelonLoader\Latest.log` from the run where it happened helps a lot. Turn on **Verbose log** in that mod's settings first and repeat what went wrong: with it off, the log holds only the start line, warnings and faults.
 
