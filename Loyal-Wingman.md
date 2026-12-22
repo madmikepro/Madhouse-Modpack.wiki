@@ -10,11 +10,12 @@ A drone is any saved craft whose cockpit is a **Drone Core**.
 
 1. Open your craft in the editor.
 2. In the **Command** parts list, pick **Drone Core** and confirm **Replace Cockpit with Drone Core?**. Your cockpit's name and its place on the craft stay the same.
-3. Select the Drone Core part. Its panel holds the drone's settings:
+3. Open the Mod Settings tab and open the Drone Core Settings tab:
    - **Behavior:** how it flies (see below).
    - **Navigation:** altitude, speed, turn rate and direction.
    - **Flight tuning:** climb pitch, climb speed, maximum bank and a few more. You can leave these alone. The drone tunes itself.
-4. Save the craft.
+4. Adjust the settings and then press save settings.
+5. Save the craft.
 
 To turn it back into a normal craft, select the part and press **Revert to Cockpit**.
 
