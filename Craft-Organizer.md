@@ -1,8 +1,8 @@
 # Craft Organizer
 
-Folders, sorting, pictures and craft cards for the game's Load, Save and Save As windows. Also adds **Save Optimized**, which saves a lighter copy of a subassembly.
+Folders, sorting, pictures and craft cards for the game's Load, Save and Save As windows, and folders, pictures, cards, search and sort for the editor's parts and Subassembly lists.
 
-File: `FlyoutCraftFolders.dll` · Version in Release 1.3: 0.2.2
+File: `FlyoutCraftFolders.dll` · Version in Release 1.4: 0.3.9
 
 Your craft files never move. They stay in the game's Craft folder with or without the mod. Craft Organizer only changes how the list is shown. The folder list itself is kept in Flyout's `UserData` folder.
 
@@ -12,6 +12,8 @@ Your craft files never move. They stay in the game's Craft folder with or withou
 - **File crafts:** drag a craft onto a folder. Hold **Ctrl** and click to pick several crafts, or **Shift** to pick a range, then drag them all at once.
 - **Open or close a folder:** click its name.
 - **Rename, Move up, Move down:** right-click the folder.
+- **Move a folder:** drag its name to another place in the list.
+- **Color a folder:** right-click it and pick **Change color**. Hold the mouse on the color wheel to preview a color on the folder and its crafts; let go on the wheel to take it. **Reset** clears the color.
 - **Remove a folder:** the bin icon at the right of its name. Its crafts go back to the unfiled list. No craft is deleted.
 
 Folders show at the top of the list in every window.
@@ -47,23 +49,24 @@ Hover over a craft to see its card. Click to pin the card so it stays while you 
 
 In [Madhouse Multiplayer](Madhouse-Multiplayer), players' cards show in the lobby's player list.
 
-## Save Optimized
+## Subassemblies and the parts list
 
-Select some pieces in the editor and press **Save Optimized**. It's next to the game's own Save Subassembly button. It saves the selection as a subassembly with fewer parts, without changing how it looks:
+In the editor's parts list:
 
-- small hull pieces are joined into fewer hulls
-- wing pieces can be turned into hulls with a real wing inside (**Convert wings**)
-- paint is shrunk to the **Paint texture size** you choose
+- **Folders in the Subassembly list:** a **New folder** row at the top. Drag a subassembly onto a folder to file it, click a folder's name to open or close it, and right-click it for Rename and Change color. Your subassembly files never move.
+- **Pictures:** each subassembly gets a picture in place of the "?".
+- **A card on hover:** parts, weight, size and size on disk. For a missile it also shows the seeker, warhead and fuse.
+- **Search and sort:** a search box and five sort buttons above the list. Search finds parts and subassemblies by name across every tab. Sort by **Default**, **A-Z**, **Z-A**, **Weight** or **Date** (the last two for subassemblies).
 
-The saved subassembly uses only stock parts, so it works for players who don't have the mod. Fewer parts means lighter crafts, which helps in multiplayer and with many drones.
+Save Optimized (Assembly Assembler) is no longer part of Craft Organizer since Release 1.4.
 
 ## Settings
 
-Under the gear: Craft Folders, and Assembly Assembler for Save Optimized.
+Under the gear: Craft Folders.
 
 | Setting | What it does |
 |---|---|
-| Pictures | Craft pictures on or off |
+| Pictures | Craft and subassembly pictures on or off |
 | Units | km/h and m, kt and ft, or mph and ft, for the card |
 | Rescan | Looks through your craft folders again and takes any missing pictures |
-| Verbose | More detail in the log, for bug reports |
+| Verbose log | Off by default. More detail in the log, for bug reports. |
