@@ -2,7 +2,7 @@
 
 Refuel, reload your guns and get your fired missiles back without landing. R+R also replaces the game's Weapon Systems window with a map of your craft, where you can swap the missiles on any pylon.
 
-File: `FlyoutRefuelRearm.dll` · Version in Release 1.3: 0.1.66
+File: `FlyoutRefuelRearm.dll` · Version in Release 1.4: 0.1.69
 
 ## What a service does
 
@@ -55,6 +55,7 @@ Under the gear: R+R. Press **Save settings** to keep your changes. **Close** thr
 | Zone radius | The radius of the spawn zone, ports and new custom zones (1 to 10,000 m, default 100) |
 | Service key | No key by default. Press **Capture key**, then the key or combination you want. **Clear key** removes it. Shift+F9 and Shift+F10 are taken by Loyal Wingman. |
 | Add current location as zone / Remove last custom zone | Your own service zones |
+| Verbose log | Off by default. More detail in the log, for bug reports. Set at once, without Save settings. |
 
 ## With other mods
 
