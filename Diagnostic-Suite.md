@@ -2,9 +2,9 @@
 
 Three editor tools in one file, to help you build stealthier, better-flying and better-tuned crafts.
 
-File: `MadhouseDiagnosticSuite.dll` · Version in Release 1.3: 1.0.1 (RCS Diagnostic 1.0.43, Aero Diagnostics 0.1.16, Engine Diagnostics 0.2.0)
+File: `MadhouseDiagnosticSuite.dll` · Version in Release 1.4: 1.0.9 (RCS Diagnostic 1.0.44, Aero Diagnostics 0.1.21, Engine Diagnostics 0.2.1)
 
-Each tool has its own settings page under the gear. A fourth section, Thermal Diagnostics, is listed there too. It's coming in a later version.
+Each tool has its own settings page under the gear, with a **Verbose log** switch (off by default) for bug reports. A fourth section, Thermal Diagnostics, is listed there too. It's coming in a later version.
 
 ---
 
@@ -60,6 +60,8 @@ Draws smoke lines and force arrows around your craft so you can see how the air 
 | Animation | Turn the motion off to look at a still picture |
 | Props moving | Work out props as if they're turning |
 | Color bar | Its two end numbers can be edited to tune the colors |
+
+Jet engines are part of the picture: air is drawn into the intake and blown out of the nozzle, following the Joint Preview's throttle. An engine at zero throttle is off. Missile engines are left out.
 
 Bay doors and other parts the game's physics can't hit still count: the lines go around them. The panel remembers its settings and where you dragged it.
 
