@@ -2,7 +2,7 @@
 
 Adds an **Effect** part you can place anywhere on a craft to give off afterburner flames, smoke, contrails, sparks and more, driven by any of your craft's inputs. You can also switch off the game's own effects on any engine.
 
-File: `FlyoutExhaustFX.dll` · Version in Release 1.3: 0.1.37
+File: `FlyoutExhaustFX.dll` · Version in Release 1.4: 0.1.39
 
 ## Add an effect
 
@@ -41,6 +41,10 @@ Select an engine and switch its **Effects** row off. The game's own flame, smoke
 - In flight, on your craft and on every spawned drone.
 - In [Madhouse Multiplayer](Madhouse-Multiplayer), other players see your effects if they also have Exhaust FX. Players without it see your craft without them.
 - A player without the mod who loads your craft gets a plain hull piece where the effect was.
+
+## Settings
+
+Under the gear in the editor: Exhaust FX. One switch, **Verbose log** (off by default), for bug reports.
 
 ## Where the settings are kept
 
