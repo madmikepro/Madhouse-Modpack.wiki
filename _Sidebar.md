@@ -2,6 +2,7 @@
 
 - [Installing](Installing)
 - [Safety and logging](Madhouse-Mods-Safety-and-Logging-Notice)
+- [Changelog](Changelog)
 
 **Mods**
 
