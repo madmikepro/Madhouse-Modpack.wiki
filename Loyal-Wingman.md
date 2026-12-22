@@ -2,7 +2,7 @@
 
 Spawn your own saved crafts in flight as drones that fly with you or against you, in formation, with their own weapons. Loyal Wingman is NextSpawn (the spawning) and Drone Core (the drone pilot) in one file.
 
-File: `LoyalWingman.dll` · Versions in Release 1.3: NextSpawn 0.7.21, Drone Core 0.3.83
+File: `LoyalWingman.dll` · Versions in Release 1.4: NextSpawn 0.7.34, Drone Core 0.3.86
 
 ## 1. Make a drone in the editor
 
@@ -87,7 +87,10 @@ Under the gear: NextSpawn and Drone Core.
 |---|---|
 | Wreck removal (s) | How long wrecks stay before they're removed. 0 means never. Up to 600. |
 | World smoothing | Smooths the motion of spawned crafts |
-| Verbose log | More detail in the log, for bug reports |
+| Steady hinges | Off by default. Makes the hinged parts of crafts you spawn hold steadier. |
+| Verbose log | Off by default. More detail in the log, for bug reports. NextSpawn and Drone Core each have their own switch. |
+
+A spawned craft whose physics goes wrong is put back to its last good moment. If it goes wrong again right away it is frozen in place.
 
 ## With other mods
 
