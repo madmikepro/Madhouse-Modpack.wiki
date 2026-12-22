@@ -22,14 +22,14 @@ You can install all eight mods or only the ones you want. For multiplayer, see t
 2. Copy the new DLLs into `Flyout\Mods`, replacing the old ones.
 3. Delete any copy whose name ends in `(1)`, `(2)` and so on. Windows makes these when a download lands next to a file of the same name, and MelonLoader would load both.
 
-If you're coming from an older beta pack, some mods may move the old files they replace into `Mods\OldMods` on the first start. MelonLoader doesn't load that folder. Start the game a second time after that.
+If you're coming from a beta pack or from before Release 1.2, delete these from `Flyout\Mods` if they are there: `JimmyRig.dll`, `NextSpawn.dll`, `FlyoutDroneCore.dll`, `FlyoutRcsDiagnostic.dll`, `FlyoutAeroDiagnostic.dll`, `FlyoutEngineDiagnostic.dll` and `GifMeLoading.dll`. They are inside the pack's DLLs now. Since Release 1.4 the mods no longer move old files away for you, and with an old file left in, both copies load.
 
 ## Checking your download
 
 Each release has a `.sha256` file. To check a file in PowerShell:
 
 ```
-Get-FileHash .\MadhouseModsRelease-1.3.zip
+Get-FileHash .\MadhouseModsRelease-1.4.zip
 ```
 
 The number it prints should match the one in the `.sha256` file. If it doesn't, don't use the file. Download it again from the Releases page.
@@ -41,6 +41,10 @@ The DLLs are not code signed yet. Windows Defender, browsers and Discord sometim
 ## Is it working?
 
 Open `Flyout\MelonLoader\Latest.log` after starting the game. Each mod writes a line with its name and version when it loads.
+
+## The log and Verbose log
+
+Since Release 1.4 every mod has a **Verbose log** switch in its settings, off by default. With it off a mod writes its start line, warnings and faults only. Turn it on when you want to report a problem, repeat what went wrong, and send the log.
 
 ## Removing a mod
 
