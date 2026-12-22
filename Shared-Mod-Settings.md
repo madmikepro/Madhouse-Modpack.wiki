@@ -2,7 +2,7 @@
 
 One **Mod Settings** window for every mod you have installed, instead of a separate settings entry for each.
 
-File: `SharedModSettings.dll` · Version in Release 1.3: 0.2.34.3
+File: `SharedModSettings.dll` · Version in Release 1.4: 0.2.35
 
 ## Opening it
 
