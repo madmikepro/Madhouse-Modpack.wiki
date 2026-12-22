@@ -2,7 +2,7 @@
 
 Move, resize and hide the parts of the flight HUD, change the weather readout's units, and play GIFs on the game's loading screens.
 
-File: `FlyoutHudCycle.dll` · Version in Release 1.3: 0.3.1 (with GifMeLoading 0.1.2 inside)
+File: `FlyoutHudCycle.dll` · Version in Release 1.4: 0.3.13 (with GifMeLoading 0.1.2 inside)
 
 ## Edit your HUD layout
 
@@ -13,11 +13,15 @@ Open HUDCycle's page under the gear. It shows a preview of your HUD.
 3. Set **Show** to **No** to hide it (a few widgets can't be hidden).
 4. Press **Save**. **Cancel** throws your changes away.
 
-Widgets you can move: Horizon, Compass, Engines, Throttle, Input, Trims, RWR, Radar, Time and Weather.
+Widgets you can move: Horizon, Compass, Engines, Throttle, Input, Trims, RWR, Radar, Time and Weather, and since Release 1.4 the other parts of the flight HUD too, such as the missile crosshair, the warnings panel, and what other mods add ([Madhouse Multiplayer](Madhouse-Multiplayer)'s notices and health bar). Each part moves and hides as one piece.
+
+- A part the game isn't showing right now is drawn dim, with "(not shown now)" under its name.
+- **Ignore in editor** takes a widget's box out of the preview so it doesn't cover the others. It changes nothing in flight.
 
 - **Snap to grid** lines things up. Set the **Grid spacing** from 0.1 to 10 percent.
 - **Reset selected** puts one widget back where the game had it. **Reset All** resets the whole layout.
 - The radar preview can be shown small or large.
+- **Verbose log** on the window's top bar (off by default) is for bug reports.
 
 ## Weather units
 
